@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+
+# Built or machine-specific launchers: rebuild with launcher\build-launcher.cmd / make-shortcut.ps1
+bin/rsvp-quick.exe
+bin/*.lnk
+
+# Local copies with real paths/names for this machine (never committed)
+*.local.md

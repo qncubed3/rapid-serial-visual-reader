@@ -1,0 +1,7 @@
+Emphasis demo. Words that can change what a sentence means are held a little longer and turn amber. The red anchor letter stays put.
+
+The migration did not finish. Only 3 of the 12 tables were copied, and the rest might need a rerun.
+
+Do not restart the server unless the backup is complete. It usually takes about 20 minutes, but never more than half an hour.
+
+The heuristic is a simple word list, so it can be wrong. In "one of them" the word one is marked even though it barely matters, and a phrase like "fail to" is not caught at all.
